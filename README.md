@@ -1,7 +1,7 @@
 ## About Me
 
 <h3 align="center">
-  <samp>&gt; Hey, I am Mohammed</samp>
+  <samp>&gt; Hey, I'm Mohammed</samp>
 </h3>
 <br>
 <p align="center">
@@ -30,6 +30,9 @@
 </p>
 
 
+## Tools
+
+[![My Skills](https://skillicons.dev/icons?i=py,git,github,docker)](https://skillicons.dev) 
 
 
 
