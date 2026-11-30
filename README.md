@@ -6,7 +6,7 @@
 <br>
 <p align="center">
   <samp>
-    <b>I am a Self-learner, interested in ▼</b>
+    <b>I am a Tech enthusiast, interested in ▼</b>
   </samp>
 </p>
 
