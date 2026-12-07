@@ -24,8 +24,8 @@
 <p align="center">
   <samp>
     I just finished high school and haven't started university yet, so for now I learn on my own.
-    I love learning new things, mostly through online courses and small projects.
-    I'm into Python, networking, and cybersecurity, and I hope to study this field at university.
+    I love learning new things in tech and I build projects with it.
+    I'm into Python, networking, and cybersecurity.
   </samp>
 </p>
 
